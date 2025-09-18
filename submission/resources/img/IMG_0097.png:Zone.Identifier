@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://cloudconvert.com/
+HostUrl=https://us-east.storage.cloudconvert.com/tasks/333ca694-022f-483e-ac4d-b2c0a50b7e43/IMG_0097.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20250911%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20250911T214403Z&X-Amz-Expires=86400&X-Amz-Signature=4868c4531ec76275fd98d01092d2c85b9feeea8d0e2e4269c267326937d1f894&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22IMG_0097.png%22&response-content-type=image%2Fpng&x-id=GetObject
